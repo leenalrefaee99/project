@@ -7,6 +7,6 @@ function greet(){
 
 function increment(){
     let number = document.getElementById("num")
-    number.innerText = +(number.innerText) +1
+    number.innerText = +(number.innerText) + 2
 
 }
